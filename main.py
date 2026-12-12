@@ -3,6 +3,12 @@
 The excuse names the cause instead of listing symptoms. The fix never
 left the laptop, and the demo to the CEO is happening anyway. That
 last detail is the punchline, so it goes last.
+
+Revision note: "uncommitted, unpushed" escalates in the order a
+developer would check, so the confession feels procedural rather than
+random. Repeating "on my machine" turns the cliche into the literal
+explanation, and the CEO demo raises the stakes without needing a
+second sentence or a named villain.
 """
 
 import os
